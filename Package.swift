@@ -65,7 +65,7 @@ let package = Package(
         // Restore the upstream dependency when the lower-level RoPE fix ships.
         .package(
             url: "https://github.com/atlas-open-sources/mlx-swift",
-            revision: "15405f9642a6da7877c9964a688c807a641c100e"),
+            revision: "01c44a2bfe9c070e1c97e6adf43e4b6ab24f2507"),
         // 602.0.0 floor: swift.org publishes signed prebuilt swift-syntax artifacts only for
         // >= 602 tags on current toolchains; a 600.x/601.x resolution falls back to the full
         // source compile of swift-syntax.
