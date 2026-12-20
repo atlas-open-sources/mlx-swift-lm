@@ -64,7 +64,11 @@ let package = Package(
         .default(enabledTraits: ["FoundationModelsIntegration"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/ml-explore/mlx-swift", .upToNextMinor(from: "0.33.0")),
+        // Fork-only: align the mlx-swift identity with downstream consumers.
+        // Restore the upstream dependency when the lower-level RoPE fix ships.
+        .package(
+            url: "https://github.com/atlas-open-sources/mlx-swift",
+            revision: "15405f9642a6da7877c9964a688c807a641c100e"),
         // 602.0.0 floor: swift.org publishes signed prebuilt swift-syntax artifacts only for
         // >= 602 tags on current toolchains; a 600.x/601.x resolution falls back to the full
         // source compile of swift-syntax.
